@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+.leaflet-container {
+  background: #14365c !important;
+}
+
+.leaflet-interactive:focus,
+.leaflet-container:focus,
+path:focus {
+  outline: none !important;
+}
+
+.leaflet-tooltip.tactical-tooltip {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+
+/* Global Map Layers Overrides */
+.leaflet-tile {
+  image-rendering: smooth !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+.procedural-base-tile {
+  transition: none !important;
+}
+
+.base-map-tile,
+.dark .base-map-tile {
+  filter: none !important;
+}
+.terrain-tile {
+  opacity: 0.22 !important;
+  transition: opacity 0.3s ease;
+}
+.terrain-tile-dark {
+  filter: grayscale(1) contrast(1.4) brightness(1.1) !important;
+  opacity: 0.16 !important;
+}
+
+/* Demilitarized Buffer Zone (DMZ) Hatched Neutral Style (Requirement 2) */
+.buffer-zone-hatched {
+  fill: url(#buffer-hatch-pattern) !important;
+  stroke: #94a3b8 !important;
+  stroke-width: 2px !important;
+  stroke-dasharray: 4, 3 !important;
+  fill-opacity: 0.85 !important;
+}
+
+.buffer-zone-hatched:hover {
+  stroke: #e2e8f0 !important;
+  stroke-width: 3px !important;
+}
+
+/* Neutral hatched background fallback for HTML/SVG elements */
+.bg-hatched-neutral {
+  background-color: #334155;
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 5px,
+    rgba(203, 213, 225, 0.35) 5px,
+    rgba(203, 213, 225, 0.35) 9px
+  );
+}
+

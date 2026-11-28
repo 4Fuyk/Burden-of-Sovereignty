@@ -1,0 +1,8 @@
+{
+  "name": "Burden of Sovereignty",
+  "description": "Dünya haritası üzerinden ülkeleri seçip meclis, kurultay, parti kurma ve seçim kampanyaları süreçlerini yönettiğiniz kapsamlı bir siyasi strateji simülasyonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
